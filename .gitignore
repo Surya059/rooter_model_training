@@ -1,0 +1,9 @@
+ocr_ground_truth_data/
+PaddleOCR/
+.venv/
+pretrained/
+inference/
+reports/
+output/
+ocr_ground_truth_data_processed*/
+tools/paddle_lite/
