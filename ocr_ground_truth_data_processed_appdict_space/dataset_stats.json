@@ -1,0 +1,9 @@
+{
+  "input_dir": "/home/ec2-user/ocr_model_training/ocr_ground_truth_data_processed_appdict",
+  "output_dir": "/home/ec2-user/ocr_model_training/ocr_ground_truth_data_processed_appdict_space",
+  "train_count": 4331,
+  "val_count": 482,
+  "replaced_lines": 3906,
+  "placeholder": "\\u2581",
+  "images_mode": "link"
+}
